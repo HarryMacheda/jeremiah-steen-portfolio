@@ -1,22 +1,35 @@
-import { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { AppBar, Box, Button, Toolbar, Typography } from '@mui/material';
 
-export function Navigation() {
+import { useEffect, useRef, useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
+import {
+  AppBar,
+  Box,
+  Button,
+  Toolbar,
+  Typography,
+} from '@mui/material';
+
+export function DesktopNavigation() {
   const [isShrunk, setIsShrunk] = useState(false);
   const [showLinks, setShowLinks] = useState(true);
+
   const lastScrollY = useRef(0);
   const animationFrame = useRef<number | null>(null);
 
+  const location = useLocation();
+
   useEffect(() => {
-    if (typeof window === 'undefined') return;
-    if (window.location.pathname === '/about') {
+    // About page always displays the expanded navigation
+    if (location.pathname === '/about') {
       setIsShrunk(false);
       setShowLinks(true);
       return;
     }
 
     const SCROLL_THRESHOLD = 24;
+
+    // Reset scroll tracking when changing routes
+    lastScrollY.current = window.scrollY;
 
     const handleScroll = () => {
       if (animationFrame.current !== null) {
@@ -26,15 +39,17 @@ export function Navigation() {
       animationFrame.current = window.requestAnimationFrame(() => {
         const currentScrollY = window.scrollY;
         const delta = currentScrollY - lastScrollY.current;
+
         const scrollingUp = delta < -SCROLL_THRESHOLD;
         const scrollingDown = delta > SCROLL_THRESHOLD;
-        const nextIsShrunk = currentScrollY > 0;
 
-        setIsShrunk((prev) => (prev === nextIsShrunk ? prev : nextIsShrunk));
+        setIsShrunk(currentScrollY > 0);
+
         setShowLinks((prev) => {
           if (currentScrollY === 0) return true;
           if (scrollingUp) return true;
           if (scrollingDown) return false;
+
           return prev;
         });
 
@@ -42,15 +57,27 @@ export function Navigation() {
       });
     };
 
-    window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener('scroll', handleScroll, {
+      passive: true,
+    });
+
     handleScroll();
+
     return () => {
       window.removeEventListener('scroll', handleScroll);
+
       if (animationFrame.current !== null) {
         window.cancelAnimationFrame(animationFrame.current);
+        animationFrame.current = null;
       }
     };
-  }, [window.location.pathname]);
+  }, [location.pathname]);
+
+  const navigationLinks = [
+    { label: 'Work', to: '/' },
+    { label: 'About', to: '/about' },
+    { label: 'Contact', to: '/contact' },
+  ];
 
   return (
     <AppBar
@@ -58,7 +85,9 @@ export function Navigation() {
       color="transparent"
       elevation={isShrunk ? 4 : 0}
       sx={(theme) => ({
-        backgroundColor: isShrunk ? theme.palette.background.paper : 'transparent',
+        backgroundColor: isShrunk
+          ? theme.palette.background.paper
+          : 'transparent',
         color: theme.palette.text.primary,
         transition: 'all 220ms ease',
         overflow: 'hidden',
@@ -79,7 +108,15 @@ export function Navigation() {
           },
         })}
       >
-        <Link to="/" style={{ textDecoration: 'none', color: 'inherit', textAlign: 'center' }}>
+        {/* Site title */}
+        <Link
+          to="/"
+          style={{
+            textDecoration: 'none',
+            color: 'inherit',
+            textAlign: 'center',
+          }}
+        >
           <Typography
             variant="h1"
             sx={{
@@ -91,59 +128,43 @@ export function Navigation() {
             JEREMIAH STEEN.
           </Typography>
         </Link>
+
+        {/* Navigation links */}
         <Box
+          component="nav"
+          aria-label="Main navigation"
           sx={{
             display: 'flex',
             justifyContent: 'center',
             gap: 3,
             flexWrap: 'wrap',
-            transition: 'opacity 220ms ease, transform 220ms ease, height 220ms ease',
+            transition:
+              'opacity 220ms ease, transform 220ms ease, height 220ms ease',
             opacity: showLinks ? 1 : 0,
-            transform: showLinks ? 'translateY(0)' : 'translateY(-20px)',
+            transform: showLinks
+              ? 'translateY(0)'
+              : 'translateY(-20px)',
             height: showLinks ? 'auto' : 0,
             overflow: 'hidden',
             pointerEvents: showLinks ? 'auto' : 'none',
           }}
         >
-          <Button
-            component={Link}
-            to="/"
-            sx={{
-              color: 'inherit',
-              fontFamily: 'Archivo Black, sans-serif',
-              fontSize: isShrunk ? '0.825rem' : '1rem',
-              minWidth: 'auto',
-              padding: 0,
-            }}
-          >
-            Work
-          </Button>
-          <Button
-            component={Link}
-            to="/about"
-            sx={{
-              color: 'inherit',
-              fontFamily: 'Archivo Black, sans-serif',
-              fontSize: isShrunk ? '0.825rem' : '1rem',
-              minWidth: 'auto',
-              padding: 0,
-            }}
-          >
-            About
-          </Button>
-          <Button
-            component={Link}
-            to="/about"
-            sx={{
-              color: 'inherit',
-              fontFamily: 'Archivo Black, sans-serif',
-              fontSize: isShrunk ? '0.825rem' : '1rem',
-              minWidth: 'auto',
-              padding: 0,
-            }}
-          >
-            Contact
-          </Button>
+          {navigationLinks.map((item) => (
+            <Button
+              key={item.to}
+              component={Link}
+              to={item.to}
+              sx={{
+                color: 'inherit',
+                fontFamily: 'Archivo Black, sans-serif',
+                fontSize: isShrunk ? '0.825rem' : '1rem',
+                minWidth: 'auto',
+                padding: 0,
+              }}
+            >
+              {item.label}
+            </Button>
+          ))}
         </Box>
       </Toolbar>
     </AppBar>
