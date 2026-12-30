@@ -14,63 +14,63 @@
         ],
         "services": [
             "Publication",
-            "Photography"
+            "Typography"
         ],
-        "hero": "hero.webp",
+        "hero": "hero.jpg",
         "banner": "",
         "assetPath": "/assets/anomalous",
         "gallery": [
             [
                 {
-                    "src": "1.webp",
+                    "src": "1.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "2.webp",
+                    "src": "2.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "3.webp",
+                    "src": "3.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "4.webp",
+                    "src": "4.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "5.webp",
+                    "src": "5.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "6.webp",
+                    "src": "6.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "7.webp",
+                    "src": "7.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "8.webp",
+                    "src": "8.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "9.webp",
+                    "src": "9.jpg",
                     "alt": "",
                     "description": ""
                 }
@@ -93,61 +93,61 @@
             "Brand Identity",
             "Logo Design"
         ],
-        "hero": "hero.webp",
+        "hero": "hero.jpg",
         "banner": "",
         "assetPath": "/assets/enstro",
         "gallery": [
             [
                 {
-                    "src": "1.webp",
+                    "src": "1.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "2.webp",
+                    "src": "2.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "3.webp",
+                    "src": "3.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "4.webp",
+                    "src": "4.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "5.webp",
+                    "src": "5.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "6.webp",
+                    "src": "6.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "7.webp",
+                    "src": "7.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "8.webp",
+                    "src": "8.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "9.webp",
+                    "src": "9.jpg",
                     "alt": "",
                     "description": ""
                 }
@@ -173,58 +173,58 @@
             "Web Design UI/UX",
             "3D Modelling"
         ],
-        "hero": "hero.webp",
+        "hero": "hero.jpg",
         "banner": "",
         "assetPath": "/assets/here",
         "gallery": [
             [
                 {
-                    "src": "1.webp",
+                    "src": "1.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "2.webp",
+                    "src": "2.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "3.webp",
+                    "src": "3.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "4.webp",
+                    "src": "4.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "5.webp",
+                    "src": "5.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "6.webp",
+                    "src": "6.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "8.webp",
+                    "src": "8.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "7.webp",
+                    "src": "7.jpg",
                     "alt": "",
                     "description": ""
                 }
@@ -245,59 +245,59 @@
             "Brand identity",
             "Product photography"
         ],
-        "hero": "hero.webp",
-        "banner": "banner.webp",
+        "hero": "hero.jpg",
+        "banner": "banner.jpg",
         "assetPath": "/assets/anex",
         "gallery": [
             [
                 {
-                    "src": "1.webp",
+                    "src": "1.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "2.webp",
+                    "src": "2.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "3.webp",
+                    "src": "3.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "4.webp",
+                    "src": "4.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "5.webp",
+                    "src": "5.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "6.webp",
+                    "src": "6.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "7.webp",
+                    "src": "7.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "8.webp",
+                    "src": "8.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "9.webp",
+                    "src": "9.jpg",
                     "alt": "",
                     "description": ""
                 }
@@ -314,69 +314,69 @@
             "This work was shot using lenses from the 1970s to create this soft-focused, hazy effect. I then manipulated the light, shadows, texture, and objects used to detach itself from reality to create this intimate otherworldly effect.",
             "Through my work, I want to create a space for reflection, to consider how much you see on a day-to-day basis, whether it is by your own choice or is being fed to you by an algorithm that only sees you as a sheep to exploit for their gain, trying to manipulate your own thoughts and stop you from questioning what’s truly going on around you."
         ],
-        "services": [],
-        "hero": "hero.webp",
-        "banner": "banner.webp",
+        "services": ["Portrait Photography"],
+        "hero": "hero.jpg",
+        "banner": "banner.jpg",
         "assetPath": "/assets/control",
         "gallery": [
             [
                 {
-                    "src": "1.webp",
+                    "src": "1.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "2.webp",
+                    "src": "2.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "3.webp",
+                    "src": "3.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "4.webp",
+                    "src": "4.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "5.webp",
+                    "src": "5.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "6.webp",
+                    "src": "6.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "7.webp",
+                    "src": "7.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "8.webp",
+                    "src": "8.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "9.webp",
+                    "src": "9.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "10.webp",
+                    "src": "10.jpg",
                     "alt": "",
                     "description": ""
                 }
@@ -398,68 +398,68 @@
             "Live Photography",
             "Motion Graphics"
         ],
-        "hero": "hero.webp",
-        "banner": "banner.webp",
+        "hero": "hero.jpg",
+        "banner": "banner.jpg",
         "assetPath": "/assets/grimshaw",
         "gallery": [
             [
                 {
-                    "src": "1.webp",
+                    "src": "1.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "2.webp",
+                    "src": "2.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "3.webp",
+                    "src": "3.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "4.webp",
+                    "src": "4.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "5.webp",
+                    "src": "5.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "6.webp",
+                    "src": "6.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "7.webp",
+                    "src": "7.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "8.webp",
+                    "src": "8.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "9.webp",
+                    "src": "9.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "10.webp",
+                    "src": "10.jpg",
                     "alt": "",
                     "description": ""
                 },
@@ -471,7 +471,7 @@
             ],
             [
                 {
-                    "src": "12.webp",
+                    "src": "12.jpg",
                     "alt": "",
                     "description": ""
                 }
@@ -497,147 +497,147 @@
             "Publication",
             "Photography"
         ],
-        "hero": "hero.webp",
+        "hero": "hero.jpg",
         "banner": "",
         "assetPath": "/assets/century",
         "gallery": [
             [
                 {
-                    "src": "1.webp",
+                    "src": "1.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "2.webp",
+                    "src": "2.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "3.webp",
+                    "src": "3.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "4.webp",
+                    "src": "4.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "5.webp",
+                    "src": "5.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "6.webp",
+                    "src": "6.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "7.webp",
+                    "src": "7.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "8.webp",
+                    "src": "8.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "9.webp",
+                    "src": "9.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "10.webp",
+                    "src": "10.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "11.webp",
+                    "src": "11.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "12.webp",
+                    "src": "12.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "13.webp",
+                    "src": "13.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "14.webp",
+                    "src": "14.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "15.webp",
+                    "src": "15.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "16.webp",
+                    "src": "16.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "17.webp",
+                    "src": "17.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "18.webp",
+                    "src": "18.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "19.webp",
+                    "src": "19.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "20.webp",
+                    "src": "20.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "21.webp",
+                    "src": "21.jpg",
                     "alt": "",
                     "description": ""
                 },
                 {
-                    "src": "22.webp",
+                    "src": "22.jpg",
                     "alt": "",
                     "description": ""
                 }
             ],
             [
                 {
-                    "src": "23.webp",
+                    "src": "23.jpg",
                     "alt": "",
                     "description": ""
                 }

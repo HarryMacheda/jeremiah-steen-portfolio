@@ -59,12 +59,28 @@ theme = createTheme(theme, {
       fontFamily:["Archivo Black", "sans-serif"].join(','),
       fontSize: "26pt",
       lineHeight: "28pt",
+      [theme.breakpoints.down('lg')]: {
+        fontSize: '19pt',
+        lineHeight: "22pt",
+      },
+      [theme.breakpoints.down('md')]: {
+        fontSize: '18pt',
+        lineHeight: "21pt",
+      },
     },
     lsh: {
       fontFamily:["Archivo Medium", "sans-serif"].join(','),
       fontSize: "20pt",
       lineHeight: "24pt",
       letterSpacing: "0.5pt",
+      [theme.breakpoints.down('lg')]: {
+        fontSize: '17pt',
+        lineHeight: "20pt",
+      },
+      [theme.breakpoints.down('md')]: {
+        fontSize: '14pt',
+        lineHeight: "17pt",
+      },
     },
     bi: {
       fontFamily:["Archivo Normal", "sans-serif"].join(','),

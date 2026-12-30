@@ -122,7 +122,7 @@ export function DesktopNavigation() {
           <Typography
             variant="hdn"
             sx={{
-              ...(isShrunk && { fontSize: '22px' }),
+              ...(isShrunk && { fontSize: '100px' }),
             }}
           >
             JEREMIAH STEEN.

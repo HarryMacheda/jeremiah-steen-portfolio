@@ -4,6 +4,7 @@ import { useMediaQuery, useTheme, Box } from '@mui/material';
 
 import { DesktopNavigation } from './DesktopNavigation';
 import { MobileNavigation } from './MobileNavigation';
+import { PAGE_MARGIN, PAGE_MARGIN_MOBILE } from '../../styles/constants';
 
 export function MainLayout() {
   const theme = useTheme();
@@ -13,7 +14,9 @@ export function MainLayout() {
     <>
       {isMobile ? <MobileNavigation /> : <DesktopNavigation />}
 
-      <Box component="main">
+      <Box component="main" sx={{
+        margin: (isMobile ? PAGE_MARGIN_MOBILE : PAGE_MARGIN)
+      }}>
         <Outlet />
       </Box>
     </>
