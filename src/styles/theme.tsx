@@ -2,7 +2,19 @@ import { type ReactNode } from 'react'
 import CssBaseline from '@mui/material/CssBaseline'
 import { ThemeProvider as MuiThemeProvider, createTheme } from '@mui/material/styles'
 
-const theme = createTheme({
+let theme = createTheme({
+  breakpoints: {
+    values: {
+      xs: 0, //ignore
+      sm: 320, //ignore
+      md: 700,
+      lg: 1400,
+      xl: 3960, //ignore
+    },
+  },
+});
+
+theme = createTheme(theme, {
   palette: {
     mode: 'light',
     background: {
@@ -16,24 +28,69 @@ const theme = createTheme({
   },
   typography: {
     fontFamily: ["Archivo Normal", "sans-serif"].join(','),
+    hdn: {
+      fontFamily:["Archivo Black", "sans-serif"].join(','),
+      fontSize: "100pt",
+      lineHeight: "104pt",
+      [theme.breakpoints.down('lg')]: {
+        fontSize: '50pt',
+        lineHeight: "54pt",
+      },
+      [theme.breakpoints.down('md')]: {
+        fontSize: '26pt',
+        lineHeight: "29pt",
+      },
+    },
+    hdm: {
+      fontFamily:["Archivo Black", "sans-serif"].join(','),
+      fontSize: "20pt",
+      lineHeight: "24pt",
+      [theme.breakpoints.down('lg')]: {
+        fontSize: '17pt',
+        lineHeight: "21pt",
+      },
+      [theme.breakpoints.down('md')]: {
+        fontSize: '20pt',
+        lineHeight: "23pt",
+      },
+
+    },
+    lh1: {
+      fontFamily:["Archivo Black", "sans-serif"].join(','),
+      fontSize: "26pt",
+      lineHeight: "28pt",
+    },
+    lsh: {
+      fontFamily:["Archivo Medium", "sans-serif"].join(','),
+      fontSize: "20pt",
+      lineHeight: "24pt",
+      letterSpacing: "0.5pt",
+    },
+    bi: {
+      fontFamily:["Archivo Normal", "sans-serif"].join(','),
+      fontSize: "30pt",
+      lineHeight: "39pt",
+      letterSpacing: "0.1pt",
+    },
     h1: {
-        fontFamily:["Archivo Black", "sans-serif"].join(','),
-        fontWeight: 700,
-        fontSize: "48px"
+      fontFamily:["Archivo Black", "sans-serif"].join(','),
+      fontSize: "48pt",
+      lineHeight: "52pt",
+      paragraphSpacing: "32pt",
     },
     h2: {
-        fontFamily:["Archivo Black", "sans-serif"].join(','),
-        fontWeight: 900,
-        fontSize: "30px"
+      fontFamily:["Archivo Bold", "sans-serif"].join(','),
+      fontSize: "24pt",
+      lineHeight: "30pt",
+      letterSpacing: "0.1pt",
+      paragraphSpacing: "16pt",
     },
     body1: {
-        fontSize: '24px',
-        fontWeight: 500,
-        lineHeight: 1,
-    },
-    body2: {
-        fontSize: '20px',
-        fontWeight: 500,
+       fontFamily:["Archivo Medium", "sans-serif"].join(','),
+      fontSize: '20pt',
+      lineHeight: "28pt",
+      letterSpacing: "0.1pt",
+      paragraphSpacing: "16pt",
     },
   },
 })

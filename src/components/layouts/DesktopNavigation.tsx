@@ -7,9 +7,12 @@ import {
   Button,
   Toolbar,
   Typography,
+  useMediaQuery,
 } from '@mui/material';
+import theme from '../../styles/theme';
 
 export function DesktopNavigation() {
+  const isTablet = useMediaQuery(theme.breakpoints.down('md'));
   const [isShrunk, setIsShrunk] = useState(false);
   const [showLinks, setShowLinks] = useState(true);
 
@@ -108,7 +111,6 @@ export function DesktopNavigation() {
           },
         })}
       >
-        {/* Site title */}
         <Link
           to="/"
           style={{
@@ -118,18 +120,15 @@ export function DesktopNavigation() {
           }}
         >
           <Typography
-            variant="h1"
+            variant="hdn"
             sx={{
-              fontSize: isShrunk ? '22px' : '126px',
-              transition: 'font-size 220ms ease',
-              lineHeight: 1,
+              ...(isShrunk && { fontSize: '22px' }),
             }}
           >
             JEREMIAH STEEN.
           </Typography>
         </Link>
 
-        {/* Navigation links */}
         <Box
           component="nav"
           aria-label="Main navigation"
@@ -155,14 +154,15 @@ export function DesktopNavigation() {
               component={Link}
               to={item.to}
               sx={{
-                color: 'inherit',
-                fontFamily: 'Archivo Black, sans-serif',
-                fontSize: isShrunk ? '0.825rem' : '1rem',
-                minWidth: 'auto',
-                padding: 0,
+                color: 'text.primary',
               }}
             >
-              {item.label}
+              <Typography 
+                variant='hdm' 
+                sx={{...(isShrunk && { fontSize: '16px' }) }}
+              >
+                {item.label}
+              </Typography>
             </Button>
           ))}
         </Box>
