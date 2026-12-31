@@ -10,3 +10,12 @@ export const ASSET_ROUTE = "/assets/";
 export const HOME_GRID_GAP = "20px";
 export const HOME_GRID_GAP_MOBILE = "16px";
 export const HOME_GRID_ITEM_GAP = "12px"; //Gap between the image and the text in the project panel on the home page
+
+//Project Page
+export const PROJECT_DESCRIPTION_MARGIN = "121px 0 120px 0";
+export const PROJECT_DESCRIPTION_MARGIN_MOBILE = "48px 0 48px 0";
+
+//About Page
+export const ABOUT_SECTION_GAP = "520px";
+export const ABOUT_SECTION_GAP_TABLET = "80px";
+export const ABOUT_SECTION_GAP_MOBILE = "0px";
