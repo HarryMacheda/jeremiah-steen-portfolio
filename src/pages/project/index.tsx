@@ -1,13 +1,12 @@
 import { Box, Grid, Stack, Typography, useMediaQuery } from "@mui/material";
 import { useNavigate, useParams } from "react-router-dom";
-import type { Project } from "../../data/projects";
-import data from '../../data/projects.json';
-import { ASSET_ROUTE, HOME_GRID_GAP, HOME_GRID_ITEM_GAP, PROJECT_DESCRIPTION_MARGIN } from "../../styles/constants";
+import { projects } from "../../data/projects";
+import { ASSET_ROUTE, HOME_GRID_GAP, HOME_GRID_ITEM_GAP, PROJECT_DESCRIPTION_MARGIN, PROJECT_GRID_ITEM_GAP, PROJECT_GRID_ITEM_GAP_MOBILE } from "../../styles/constants";
 import theme from "../../styles/theme";
 
 export const Component = () => {
     const { slug } = useParams();
-    const project = (data as Project[]).find((project: Project) => project.id === slug);
+    const project = projects.find((project) => project.id === slug);
     const navigate = useNavigate();
     const isMobile = useMediaQuery(theme.breakpoints.down('md'));
 
@@ -48,19 +47,21 @@ export const Component = () => {
             ))}
         </Grid>
 
-        <Stack spacing={HOME_GRID_ITEM_GAP} direction={isMobile ? "column" : "row"}>
-            <Stack sx={{ width: (isMobile ? "100%" : "50%") }}>
-                {project.brief && (<>
-                    <Typography variant="h1">Brief<br /><br /></Typography>
+        <Stack spacing={isMobile ? PROJECT_GRID_ITEM_GAP_MOBILE : PROJECT_GRID_ITEM_GAP} direction={isMobile ? "column" : "row"}>
+            <Stack sx={{ width: (isMobile ? "100%" : "60%") }}>
+                {project.brief && (<Box sx={{marginBottom: isMobile ? "16pt" : "32pt"}}>
+                    <Typography variant="h1">Brief</Typography>
                     <Typography variant="body1">{project.brief}</Typography>
-                </>
+                </Box>
                 )}
-                <Typography variant="h1"><br />{project.brief ? "Response" : "About"}<br /><br /></Typography>
-                <Typography variant="body1">{project.response}</Typography>
+                <Box>
+                    <Typography variant="h1">{project.brief ? "Response" : "About"}</Typography>
+                    <Typography variant="body1">{project.response}</Typography>
+                </Box>
             </Stack>
-            <Stack sx={{ width: (isMobile ? "100%" : "50%") }}>
+            <Stack sx={{ width: (isMobile ? "100%" : "40%") }}>
                 {project.services.length > 0 && (<>
-                    <Typography variant="h1">Services<br /><br /></Typography>
+                    <Typography variant="h1">Services</Typography>
                     <Typography variant="body1">{project.services.map(service => <>{service}<br /><br /></>)}</Typography>
                 </>
                 )}

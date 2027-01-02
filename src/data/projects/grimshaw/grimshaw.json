@@ -1,0 +1,95 @@
+{
+    "id": "grimshaw",
+    "title": "Grimshaw Band",
+    "description": "Grimshaw Band is a punk metal band based in Melbourne.",
+    "brief": [
+        "Grimshaw Band hires me as their photographer for their live performances, and commissioned me to produce a ten-second animation for Instagram to promote their new demo, ‘Black eyes.’"
+    ],
+    "response": [
+        "For their live performances, a custom style has been developed to reflect the band. Soft tones of blue sit in the shadows, and orange in the highlights, reflecting the band’s colours paired with a high grain image to make the tone feel dark and grungy, representing the sound of the band in a visual form.",
+        "For ‘Black Eye’s’ animation, I took inspiration from the UK’s punk rock scene of the 1970s, with the premise focused on the aftermath of a bar fight. Produced with handmade paper assets photographed to create a random sense of movement that has a sense of physicality and texture to reference the independent, handmade production of the punk scene."
+    ],
+    "services": [
+        "Live Photography",
+        "Motion Graphics"
+    ],
+    "hero": "hero.jpg",
+    "banner": "banner.jpg",
+    "assetPath": "/assets/grimshaw",
+    "gallery": [
+        [
+            {
+                "src": "1.jpg",
+                "alt": "",
+                "description": ""
+            },
+            {
+                "src": "2.jpg",
+                "alt": "",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "src": "3.jpg",
+                "alt": "",
+                "description": ""
+            },
+            {
+                "src": "4.jpg",
+                "alt": "",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "src": "5.jpg",
+                "alt": "",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "src": "6.jpg",
+                "alt": "",
+                "description": ""
+            },
+            {
+                "src": "7.jpg",
+                "alt": "",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "src": "8.jpg",
+                "alt": "",
+                "description": ""
+            },
+            {
+                "src": "9.jpg",
+                "alt": "",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "src": "10.jpg",
+                "alt": "",
+                "description": ""
+            },
+            {
+                "src": "11.mov",
+                "alt": "",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "src": "12.jpg",
+                "alt": "",
+                "description": ""
+            }
+        ]
+    ]
+}

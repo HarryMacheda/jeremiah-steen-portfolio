@@ -14,6 +14,8 @@ export const HOME_GRID_ITEM_GAP = "12px"; //Gap between the image and the text i
 //Project Page
 export const PROJECT_DESCRIPTION_MARGIN = "121px 0 120px 0";
 export const PROJECT_DESCRIPTION_MARGIN_MOBILE = "48px 0 48px 0";
+export const PROJECT_GRID_ITEM_GAP = "520px"; 
+export const PROJECT_GRID_ITEM_GAP_MOBILE = "12px";
 
 //About Page
 export const ABOUT_SECTION_GAP = "520px";

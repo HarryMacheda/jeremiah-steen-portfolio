@@ -1,0 +1,73 @@
+{
+    "id": "anex",
+    "title": "Anex 3D",
+    "description": "Anex 3D is a 3D printing company that supplies 3D printers and filaments, alongside offering custom 3D printing services.",
+    "brief": [
+        "The goal of this project was to design a logo and logomark for Anex 3D’s website, making slight references to the 3D print industry and using orange as the main colour, alongside product photography to advertise the filaments being sold."
+    ],
+    "response": [
+        "The Anex logo took heavy inspiration from the perceived industrial, futuristic elements of 3D printing, with a strong geometric typeface, with the letters pushed in together to create a solid object that references the infill of a 3D printer. The ‘A’ is half solid and half empty as a symbolic way of showing a 3D print half printed, which creates a strong logo mark that reflects the print process."
+    ],
+    "services": [
+        "Brand identity",
+        "Product photography"
+    ],
+    "hero": "hero.jpg",
+    "banner": "banner.jpg",
+    "assetPath": "/assets/anex",
+    "gallery": [
+        [
+            {
+                "src": "1.jpg",
+                "alt": "",
+                "description": ""
+            },
+            {
+                "src": "2.jpg",
+                "alt": "",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "src": "3.jpg",
+                "alt": "",
+                "description": ""
+            },
+            {
+                "src": "4.jpg",
+                "alt": "",
+                "description": ""
+            },
+            {
+                "src": "5.jpg",
+                "alt": "",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "src": "6.jpg",
+                "alt": "",
+                "description": ""
+            },
+            {
+                "src": "7.jpg",
+                "alt": "",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "src": "8.jpg",
+                "alt": "",
+                "description": ""
+            },
+            {
+                "src": "9.jpg",
+                "alt": "",
+                "description": ""
+            }
+        ]
+    ]
+}

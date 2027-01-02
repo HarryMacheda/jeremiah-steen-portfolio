@@ -79,7 +79,7 @@ export function DesktopNavigation() {
   const navigationLinks = [
     { label: 'Work', to: '/' },
     { label: 'About', to: '/about' },
-    { label: 'Contact', to: '/contact' },
+    { label: 'Contact', to: '/about' },
   ];
 
   return (

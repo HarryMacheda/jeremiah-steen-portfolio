@@ -143,7 +143,7 @@ export function MobileNavigation() {
 
             <ListItemButton
               component={Link}
-              to="/contact"
+              to="/about"
               onClick={closeMenu}
             >
               <ListItemText

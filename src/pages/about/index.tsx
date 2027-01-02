@@ -12,31 +12,45 @@ export const Component = () => {
             spacing={isMobile ? ABOUT_SECTION_GAP_MOBILE : isTablet ? ABOUT_SECTION_GAP_TABLET : ABOUT_SECTION_GAP}
         >
             <Box sx={!isMobile ? {maxWidth: "50%"} : {}}>
-                <Typography variant="h1">About Me.<br /><br /></Typography>
+                <Typography variant="h1">About Me.</Typography>
                 <Typography variant="body1">
-                    I’m a graphic designer who specialises in publication, branding, and photography. My design focus is on inclusivity and accessibility by focusing his work through the lens of research into colour visibility and typographic systems through a humanist approach.<br /><br />
-                    Jeremiah’s work is typographically and photographically focused. I believe that language is the strongest tool we have as designers, not just as a way to communicate ideas and information, but to communicate tone and personality through expression. Letters are so much more than written text; they’re living, breathing forms of communication.<br /><br />
-                    A photograph is an incredible tool that encapsulates the way someone is feeling in the moment and can push those emotions towards others, creating work that feels dynamic and alive. My approach to portrait photography challenges the traditional boundaries of commercial photography by engaging in work that exists outside the status quo through surrealism.
+                    I’m a graphic designer who specialises in publication, branding, and photography. My design focus is on inclusivity and accessibility by focusing his work through the lens of research into colour visibility and typographic systems through a humanist approach.
                 </Typography>
+                <Typography variant="body1">
+                    Jeremiah’s work is typographically and photographically focused. I believe that language is the strongest tool we have as designers, not just as a way to communicate ideas and information, but to communicate tone and personality through expression. Letters are so much more than written text; they’re living, breathing forms of communication.
+                </Typography>    
+                <Typography variant="body1">
+                    A photograph is an incredible tool that encapsulates the way someone is feeling in the moment and can push those emotions towards others, creating work that feels dynamic and alive. My approach to portrait photography challenges the traditional boundaries of commercial photography by engaging in work that exists outside the status quo through surrealism.
+                </Typography> 
             </Box>
             <Box>
-                <Typography variant="h1">Contact.<br /><br /></Typography>
+                <Typography variant="h1">Contact.</Typography>
                 <Typography variant="body1">
                     Have a project in mind?<br />
-                    Reach out through my email or socials to get in touch.<br /><br />
-                    <Link href="mailto:jsteendesign@gmail.com" 
+                    Reach out through my email or socials to get in touch.
+                </Typography>
+
+                 <Typography variant="body1">
+                    <Link 
+                        component="a"
+                        target="_blank" href={"mailto:jsteendesign@gmail.com"} 
                         sx={{ textDecoration: 'none', color: 'inherit' }}
                     >
                         <strong>Email:</strong><br />
-                        jsteendesign@gmail.com<br /><br />
-                    </Link>
-                    <Link href="https://www.instagram.com/jsteen_designs"
+                        jsteendesign@gmail.com
+                    </Link>  
+                 </Typography>
+
+                 <Typography variant="body1">
+                    <Link 
+                        component="a"
+                        target="_blank" href={"https://www.instagram.com/jsteen_designs"}
                         sx={{ textDecoration: 'none', color: 'inherit' }}
                     >
                         <strong>Instagram:</strong><br />
                         jsteen_designs
                     </Link> 
-                </Typography>
+                 </Typography>
             </Box>
         </Stack>
     </>

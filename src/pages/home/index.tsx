@@ -1,6 +1,5 @@
 import { Box, Grid, Link, Stack, Typography, useMediaQuery } from "@mui/material"
-import data from '../../data/projects.json';
-import type { Project } from "../../data/projects";
+import { projects, type Project } from "../../data/projects";
 import theme from "../../styles/theme";
 import { ASSET_ROUTE, HOME_GRID_GAP, HOME_GRID_GAP_MOBILE, HOME_GRID_ITEM_GAP } from "../../styles/constants";;
 
@@ -9,7 +8,7 @@ export const Component = () => {
 
     return (<>
         <Grid container spacing={isMobile ? HOME_GRID_GAP_MOBILE : HOME_GRID_GAP}>
-            {(data as Project[]).map((project: Project) => (
+            {projects.map((project: Project) => (
                 <Grid key={project.id} size={isMobile ? 12 : 6}>
                     <ProjectPanel project={project} />
                 </Grid>
